@@ -1,4 +1,4 @@
-`store = {
+store = {
     session: {},
     spots: {
         spotId: {
@@ -21,4 +21,4 @@
         },
         optionalOrderedList: []
     }
-}`
+}
