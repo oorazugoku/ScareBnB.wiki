@@ -1,1 +1,4 @@
-Welcome to the Mod4ProjectBackend wiki!
+Welcome to the ScareBnB wiki!
+
+An AirBnB clone with a twist!! It's ScareBnB where you only stay in Haunted / Scary homes!
+
