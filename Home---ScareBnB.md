@@ -2,3 +2,6 @@ Welcome to the ScareBnB wiki!
 
 An AirBnB clone with a twist!! It's ScareBnB where you only stay in Haunted / Scary homes!
 
+Pages:
+* [Database  Schema](https://github.com/oorazugoku/Mod4ProjectBackend/wiki/Database-Schema)
+
