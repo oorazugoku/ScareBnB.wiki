@@ -4,4 +4,4 @@ An AirBnB clone with a twist!! It's ScareBnB where you only stay in Haunted / Sc
 
 Pages:
 * [Database  Schema](https://github.com/oorazugoku/Mod4ProjectBackend/wiki/Database-Schema)
-* [State Shape](https://github.com/oorazugoku/Mod4ProjectBackend/wiki/State-Shape)
+* [Redux State Shape](https://github.com/oorazugoku/Mod4ProjectBackend/wiki/State-Shape)
