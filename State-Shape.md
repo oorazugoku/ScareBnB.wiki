@@ -7,11 +7,12 @@ store = {
     spots: {
         spotId: { spotData },
         reviews:{
-            reviewId: { reviewData }
+            reviewId: {
+                reviewData,
+                images: []
+            }
         },
-        images: {
-            imageId: { imageData }
-        },
+        images: [],
         bookings: {
             bookingId: {
                 bookingData,
