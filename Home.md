@@ -6,3 +6,4 @@ Pages:
 * [Database  Schema](https://github.com/oorazugoku/Mod4ProjectBackend/wiki/Database-Schema)
 * [Redux State Shape](https://github.com/oorazugoku/Mod4ProjectBackend/wiki/State-Shape)
 * [Features List](https://github.com/oorazugoku/Mod4ProjectBackend/wiki/Features-List)
+* [Root README](https://github.com/oorazugoku/Mod4ProjectBackend/wiki/Root-README)
