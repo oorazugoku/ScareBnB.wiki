@@ -1,8 +1,9 @@
 ```js
 store = {
-    session: {},
-    users: {
-        userId: { userData }
+    session: {
+        users: {
+            userId: { userData }
+        },
     },
     spots: {
         spotId: { spotData },
@@ -12,14 +13,7 @@ store = {
                 images: []
             }
         },
-        images: [],
-        bookings: {
-            bookingId: {
-                bookingData,
-                    user: { bookingUserData },
-                    spot: { spotData }
-            }
-        }
+        images: {},
     }
 }
 ```
